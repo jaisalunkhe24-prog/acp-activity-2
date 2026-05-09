@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Div Section Span Example</title>
+
+    <style>
+        .box {
+            border: 2px solid black;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Understanding Div, Section and Span</h1>
+
+    <!-- SECTION TAG -->
+    <section class="box">
+        <h2>About Me</h2>
+
+        <p>
+            My name is
+            <span class="highlight">Jyothiba Salunkhe</span>.
+        </p>
+
+        <p>
+            I am an Assistant Professor teaching BCA students.
+        </p>
+    </section>
+
+    <!-- DIV TAG -->
+    <div class="box">
+        <h2>Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>Java</li>
+            <li>Machine Learning</li>
+        </ul>
+    </div>
+
+    <!-- ANOTHER SECTION -->
+    <section class="box">
+        <h2>Favorite Subjects</h2>
+
+        <p>
+            I enjoy teaching
+            <span class="highlight">Web Technology</span>
+            and Programming.
+        </p>
+    </section>
+
+</body>
+
+</html>
